@@ -81,9 +81,23 @@
             <span>→</span>
           </a>
         </div>
+          <button id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="w-6 h-6"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
 
       </div>
-    </header>
+    
+      <div id="mobileNav" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-2">
+        <nav class="flex flex-col text-sm font-semibold text-slate-600">
+          <a href="/" class="py-3 border-b border-slate-100 hover:text-blue-600">Home</a>
+          <a href="/#calculator" class="py-3 border-b border-slate-100 hover:text-blue-600">Live Calculator</a>
+          <a href="/dental-implants-abroad-cost" class="py-3 border-b border-slate-100 hover:text-blue-600">Implant Costs</a>
+          <a href="/hotels/istanbul" class="py-3 border-b border-slate-100 hover:text-blue-600">Where to Stay</a>
+          <a href="/about" class="py-3 border-b border-slate-100 hover:text-blue-600">About</a>
+          <a href="/contact" class="py-3 hover:text-blue-600">Contact</a>
+        </nav>
+      </div>
+</header>
 
     <!-- Main Content -->
     <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-10">
@@ -211,5 +225,18 @@
       </div>
     </footer>
 
+  
+    <script>
+      (function () {
+        var btn = document.getElementById('navToggle');
+        var drawer = document.getElementById('mobileNav');
+        if (btn && drawer) {
+          btn.addEventListener('click', function () {
+            var nowHidden = drawer.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!nowHidden));
+          });
+        }
+      })();
+    </script>
   </body>
 </html>
