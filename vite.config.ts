@@ -30,6 +30,7 @@ export default defineConfig(() => {
     { key: 'dentalImplantsTurkeyVsUkCost', relPath: 'dental-implants-turkey-vs-uk-cost/index.html' },
     { key: 'fullSetOfTeethCost', relPath: 'full-set-of-teeth-cost/index.html' },
     { key: 'veneersInTurkeyCost', relPath: 'veneers-in-turkey-cost/index.html' },
+    { key: 'implantBrandsAbroad', relPath: 'implant-brands-abroad/index.html' },
     { key: 'hotelsIstanbul', relPath: 'hotels/istanbul/index.html' },
     { key: 'hotelsAntalya', relPath: 'hotels/antalya/index.html' },
     { key: 'hotelsMexico', relPath: 'hotels/mexico/index.html' },
